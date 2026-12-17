@@ -13,6 +13,10 @@ ENTRY = (
 )
 
 
+ENTRY_WORDS = len(ENTRY.split())
+assert ENTRY_WORDS <= 25, ENTRY_WORDS
+
+
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
@@ -21,3 +25,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# Smart-fridge sentence kept within twenty-five words.
+# Deadpan fridge voice preserved in the final line.
